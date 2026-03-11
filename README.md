@@ -4,31 +4,37 @@ AI Full Stack Developer building intelligent web applications and scalable web p
 ## Tech Stack
 ### Frontend
 
-Next.js
-React.js
-Tailwind CSS
-JavaScript
+Next.js,
+React.js,
+Tailwind CSS,
+JavaScript,
 
 ### Backend
 
-Node.js
-Express.js
-Supabase
-MongoDB
+Node.js,
+Express.js,
+Supabase,
+MongoDB,
 
 ### AI & Data
 
-Python
-AI APIs
-Vector Databases
-LLM Integrations
+Python,
+AI APIs,
+Vector Databases,
+LLM Integrations,
 
 ### Tools
 
-Git
-GitHub
-Vercel
-REST APIs
+Git,
+GitHub,
+REST APIs,
+
+### Deployment/Hosting
+
+Vercel,
+Hostinger, 
+GoDaddy,
+Render,
 
 ## Projects
 
