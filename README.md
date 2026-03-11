@@ -1,16 +1,40 @@
-## Hi there 👋
+# Hi, I'm Nagesh 👋
+AI Full Stack Developer building intelligent web applications and scalable web platforms.
 
-<!--
-**NageshShankar/NageshShankar** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+## Tech Stack
+### Frontend
 
-Here are some ideas to get you started:
+Next.js
+React.js
+Tailwind CSS
+JavaScript
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### Backend
+
+Node.js
+Express.js
+Supabase
+MongoDB
+
+### AI & Data
+
+Python
+AI APIs
+Vector Databases
+LLM Integrations
+
+### Tools
+
+Git
+GitHub
+Vercel
+REST APIs
+
+## Projects
+
+**Foodiegram**
+Short-video based food discovery platform that helps users discover restaurants, compare prices across delivery apps, and save dishes from reels.
+
+**AI Decision Logger**
+AI powered application that helps users log decisions, track outcomes, and generate insights using AI models.
+
